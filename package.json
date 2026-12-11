@@ -47,7 +47,7 @@
     "tailwindcss-animate": "^1.0.7",
     "three": "^0.185.1",
     "uuid": "^14.0.2",
-    "ws": "^8.21.3"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@prisma/client": "^7.9.1",
